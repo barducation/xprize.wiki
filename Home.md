@@ -10,5 +10,5 @@
 + you can use plus sign
 - or minus sign
 
-1 order lists
-2 are supported too
+1. order lists
+2. are supported too
